@@ -1,14 +1,10 @@
 # litehtml-qt
 
-Qt bindings for [litehtml](https://github.com/litehtml/litehtml) — a lightweight
-HTML/CSS rendering engine. This project provides the two pieces needed to embed
-litehtml in a Qt application:
+Qt bindings for [litehtml](https://github.com/litehtml/litehtml) — a lightweight HTML/CSS rendering engine. Though primarily made for [simpymail](https://github.com/mciiee/simpymail), this project provides the two pieces needed to embed litehtml in a Qt application:
 
 - **`QDocumentContainer`** — a Qt implementation of `litehtml::document_container`, the callback interface litehtml uses for text measurement/drawing, fonts, images, backgrounds, gradients and borders. Fonts are handled with `QFont`, drawing with `QPainter`, and images with `QImage`.
 - **`LiteHtmlWidget`** — a ready-to-use `QAbstractScrollArea` subclass that renders an HTML document, scrolls it (with CSS `position: fixed` elements staying pinned), tracks `:hover` styles and CSS cursors, and reports link clicks through a Qt signal.
 
-The vendored `lib/litehtml` directory contains the upstream litehtml source
-(with its bundled gumbo HTML parser), built as part of the same CMake project.
 
 ## Features
 
@@ -26,7 +22,7 @@ The vendored `lib/litehtml` directory contains the upstream litehtml source
 
 - CMake >= 3.16
 - A C++17 compiler
-- Qt 5.15 or Qt 6 (Core, Gui, Widgets, Network)
+- Qt 6 (Core, Gui, Widgets, Network)
 
 ## Building
 
